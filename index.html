@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Момент — по открытым видео Марины Кульпиной</title>
+<meta name="description" content="Десять жизненных ситуаций и двадцать точных переходов в открытые видео Марины Кульпиной. Независимый проект Nastasya.">
+<meta name="theme-color" content="#f8f6ef">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link href="fonts.css" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+<script src="collection.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="save" viewBox="0 0 24 24"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3h11A1.5 1.5 0 0 1 19 4.5V21l-7-4.8L5 21Z"/></symbol>
+<symbol id="share" viewBox="0 0 24 24"><path d="M12 15V3m-5 5 5-5 5 5M5 12H3.5v8h17v-8H19"/></symbol>
+<symbol id="diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="find" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+</svg>
+<header>
+<a class="logo" href="#home" aria-label="Момент, на главную"><img src="mark.svg" width="35" height="35" alt="">Момент</a>
+<nav aria-label="Разделы">
+<button id="home" type="button">Подборки</button>
+<button id="all" type="button">Все видео</button>
+<button id="saved" type="button" aria-label="Сохранённое"><svg class="icon"><use href="#save"/></svg><span>Сохранённое</span><b id="count">0</b></button>
+</nav>
+</header>
+<main>
+<section class="hero" id="hero">
+<div class="land" aria-hidden="true"></div>
+<div class="lead"><p class="eyebrow">Марина Кульпина &nbsp; / &nbsp; Видеонавигатор</p>
+<h1>Где Марина <br><em>об этом говорила?</em></h1>
+<p class="intro">Выбери ситуацию или введи пару слов, чтобы перейти к&nbsp;нужной минуте в&nbsp;открытых видео.</p>
+<form role="search" id="search"><svg class="icon"><use href="#find"/></svg>
+<input type="text" aria-label="Поиск по ситуациям" id="q" maxlength="180" placeholder="Например, боюсь назвать цену" autocomplete="off">
+<button class="action" type="button" id="reset" aria-label="Очистить" hidden><svg class="icon"><use href="#close"/></svg></button>
+<button type="submit" class="go" aria-label="Найти"><svg class="icon"><use href="#arrow"/></svg></button></form>
+</div></section>
+<noscript>Чтобы увидеть подборки и поиск, включите JavaScript. <a href="https://www.youtube.com/@marinakulpina9877">Перейти на канал Марины</a></noscript>
+<div id="filters" aria-label="Темы"></div>
+<section id="browser" aria-label="Подборка">
+<aside id="aside"><p class="eyebrow" id="situations">Ситуации</p><div id="list"></div></aside>
+<div id="answer" tabindex="-1" aria-live="polite"></div>
+</section>
+<section id="library" hidden tabindex="-1"></section>
+</main>
+<footer><div><b>Момент</b> &nbsp; · &nbsp; Независимое демо <a href="https://nastasya.space/" target="_blank" rel="noopener noreferrer">Nastasya</a></div><button id="about">О проекте</button></footer>
+<dialog id="info" aria-labelledby="infotitle"><button class="action" id="dismiss" aria-label="Закрыть"><svg class="icon"><use href="#close"/></svg></button>
+<img src="mark.svg" alt="" width="37" height="37">
+<h2 id="infotitle">О проекте</h2>
+<p>«Момент» — независимая демонстрация идеи навигатора. Проект не является официальным сервисом Марины Кульпиной. Участие или одобрение автора не предполагается.</p>
+<p>Здесь десять ситуаций и двадцать фрагментов. Мы подобрали их вручную по открытым видео. Заголовки, описания и вопросы для размышления составлены редакцией демо. Это не цитаты и не личная консультация.</p>
+<p>Поиск сопоставляет слова с темами прямо на устройстве. Текст запроса не отправляется на сервер. Закладки хранятся в текущем браузере. Для просмотра откроется YouTube, где действуют правила самой платформы.</p>
+<a class="ext" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@marinakulpina9877">Канал Марины на YouTube ↗</a>
+</dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>
